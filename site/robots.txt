@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musica-al-mic.vercel.app/sitemap.xml
